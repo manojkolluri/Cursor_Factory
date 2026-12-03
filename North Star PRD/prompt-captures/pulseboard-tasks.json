@@ -1,0 +1,89 @@
+[
+  {
+    "id": "TASK-1",
+    "title": "Build the board interface",
+    "notes": "- Create the static HTML shell and dark, responsive CSS for To Do, Doing, and Done.\n- Use accessible labels, native controls, readable contrast, and visible keyboard focus.\n- Follow the shared UI contract and provide both source files for integration review.",
+    "status": "in_progress",
+    "created_at": "2026-12-03T01:46:20.328Z",
+    "updated_at": "2026-12-03T01:51:08.967Z",
+    "created_by_session_id": "d2c3801a-a56d-446e-beb5-989fc39bfabb",
+    "links": [
+      {
+        "session_id": "78603749-2ac3-41de-a9d0-d042f70e9d6c"
+      },
+      {
+        "session_id": "bbbd2162-f643-4f78-ad06-07ddb27e5f05"
+      },
+      {
+        "document": {
+          "path": "deliverables/board-interface.zip",
+          "label": "Board interface source"
+        }
+      }
+    ],
+    "status_history": [
+      {
+        "to": "in_progress",
+        "at": "2026-12-03T01:46:20.328Z"
+      }
+    ]
+  },
+  {
+    "id": "TASK-2",
+    "title": "Implement persistent card actions",
+    "notes": "- Implement add, move, and delete using native keyboard-accessible controls.\n- Persist board state locally under the `pulseboard.` key prefix, with no dependencies or network calls.\n- Follow the shared UI contract and verify behavior during integration review.",
+    "status": "in_progress",
+    "created_at": "2026-12-03T01:46:20.328Z",
+    "updated_at": "2026-12-03T01:51:08.324Z",
+    "created_by_session_id": "d2c3801a-a56d-446e-beb5-989fc39bfabb",
+    "links": [
+      {
+        "session_id": "36ea2eda-895e-41ae-8722-215ff274c583"
+      },
+      {
+        "document": {
+          "path": "deliverables/card-logic.zip",
+          "label": "Card logic source"
+        }
+      },
+      {
+        "session_id": "bbbd2162-f643-4f78-ad06-07ddb27e5f05"
+      }
+    ],
+    "status_history": [
+      {
+        "to": "in_progress",
+        "at": "2026-12-03T01:46:20.328Z"
+      }
+    ]
+  },
+  {
+    "id": "TASK-3",
+    "title": "Document local use and smoke checks",
+    "notes": "- Document the exact Python server command and localhost URL, without an install step.\n- Provide a short checklist for columns, keyboard card actions, persistence, and deletion.",
+    "status": "in_progress",
+    "created_at": "2026-12-03T01:46:20.328Z",
+    "updated_at": "2026-12-03T01:51:08.974Z",
+    "created_by_session_id": "d2c3801a-a56d-446e-beb5-989fc39bfabb",
+    "links": [
+      {
+        "session_id": "b45af04d-c2d8-4d97-8848-3ca8616a5da5"
+      },
+      {
+        "document": {
+          "path": "deliverables/README.md",
+          "label": "Local run guide"
+        }
+      },
+      {
+        "session_id": "bbbd2162-f643-4f78-ad06-07ddb27e5f05"
+      }
+    ],
+    "status_history": [
+      {
+        "to": "in_progress",
+        "at": "2026-12-03T01:46:20.328Z"
+      }
+    ]
+  }
+]
