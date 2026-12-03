@@ -1,0 +1,88 @@
+[
+  {
+    "file": "36ea2eda-895e-41ae-8722-215ff274c583.settings.json",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "high",
+    "autonomyLevel": "medium",
+    "interactionMode": "auto",
+    "mission": {
+      "name": "mission-v2",
+      "metadata": {
+        "kind": "agent",
+        "missionId": "d2c3801a-a56d-446e-beb5-989fc39bfabb",
+        "spaceId": "2c08bbdd-9ba6-4102-bb12-b3cc3d16fc96",
+        "cloudSync": "on"
+      }
+    },
+    "toolExecutionMode": "script_only"
+  },
+  {
+    "file": "78603749-2ac3-41de-a9d0-d042f70e9d6c.settings.json",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "high",
+    "autonomyLevel": "medium",
+    "interactionMode": "auto",
+    "mission": {
+      "name": "mission-v2",
+      "metadata": {
+        "kind": "agent",
+        "missionId": "d2c3801a-a56d-446e-beb5-989fc39bfabb",
+        "spaceId": "2c08bbdd-9ba6-4102-bb12-b3cc3d16fc96",
+        "cloudSync": "on"
+      }
+    },
+    "toolExecutionMode": "script_only"
+  },
+  {
+    "file": "b45af04d-c2d8-4d97-8848-3ca8616a5da5.settings.json",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "high",
+    "autonomyLevel": "medium",
+    "interactionMode": "auto",
+    "mission": {
+      "name": "mission-v2",
+      "metadata": {
+        "kind": "agent",
+        "missionId": "d2c3801a-a56d-446e-beb5-989fc39bfabb",
+        "spaceId": "2c08bbdd-9ba6-4102-bb12-b3cc3d16fc96",
+        "cloudSync": "on"
+      }
+    },
+    "toolExecutionMode": "script_only"
+  },
+  {
+    "file": "bbbd2162-f643-4f78-ad06-07ddb27e5f05.settings.json",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "high",
+    "autonomyLevel": "medium",
+    "interactionMode": "auto",
+    "mission": {
+      "name": "mission-v2",
+      "metadata": {
+        "kind": "agent",
+        "missionId": "d2c3801a-a56d-446e-beb5-989fc39bfabb",
+        "spaceId": "2c08bbdd-9ba6-4102-bb12-b3cc3d16fc96",
+        "cloudSync": "on"
+      }
+    },
+    "toolExecutionMode": "script_only"
+  },
+  {
+    "file": "d2c3801a-a56d-446e-beb5-989fc39bfabb.settings.json",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "high",
+    "autonomyLevel": "medium",
+    "interactionMode": "mission",
+    "mission": {
+      "name": "mission-v2",
+      "metadata": {
+        "kind": "orchestrator",
+        "missionId": "d2c3801a-a56d-446e-beb5-989fc39bfabb",
+        "symbol": "flag",
+        "cloudSync": "on",
+        "spaceId": "2c08bbdd-9ba6-4102-bb12-b3cc3d16fc96"
+      }
+    },
+    "toolExecutionMode": "script_only"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "type": "tool_use",
+    "id": "7c7c0c68-1c76-403f-9a71-cd6fc99b02b1-1",
+    "name": "SendMessage",
+    "input": {
+      "sessionId": "36ea2eda-895e-41ae-8722-215ff274c583",
+      "message": "The docs agent successfully published using /usr/lib/factory-desktop/resources/bin/droid (not on PATH). Use this absolute path for Shared File Space publishing."
+    },
+    "script_execution": {
+      "run_id": "call_18bbc6df4a47c5b2_0",
+      "outer_tool_use_id": "call_18bbc6df4a47c5b2_0",
+      "seen": 0
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "7c7c0c68-1c76-403f-9a71-cd6fc99b02b1-2",
+    "name": "SendMessage",
+    "input": {
+      "sessionId": "78603749-2ac3-41de-a9d0-d042f70e9d6c",
+      "message": "The docs agent successfully published using /usr/lib/factory-desktop/resources/bin/droid (not on PATH). Use this absolute path for Shared File Space publishing."
+    },
+    "script_execution": {
+      "run_id": "call_18bbc6df4a47c5b2_0",
+      "outer_tool_use_id": "call_18bbc6df4a47c5b2_0",
+      "seen": 0
+    }
+  },
+  {
+    "sessionId": "36ea2eda-895e-41ae-8722-215ff274c583",
+    "message": "The docs agent successfully published using /usr/lib/factory-desktop/resources/bin/droid (not on PATH). Use this absolute path for Shared File Space publishing."
+  },
+  {
+    "sessionId": "78603749-2ac3-41de-a9d0-d042f70e9d6c",
+    "message": "The docs agent successfully published using /usr/lib/factory-desktop/resources/bin/droid (not on PATH). Use this absolute path for Shared File Space publishing."
+  }
+]
